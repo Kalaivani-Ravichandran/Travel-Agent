@@ -1,0 +1,31 @@
+research_task:
+  description: >
+    Research 5–8 activities, restaurants, or events happening in {city} during the weekend starting on {trip_date}.
+    Include a mix of indoor and outdoor options, and make sure the activities are up to date for the current year ({current_year}).
+  expected_output: >
+    A bullet-point list of 5–8 recommended activities with a short description and location for each for the weekend starting on {trip_date}.
+  agent: researcher
+
+weather_task:
+  description: >
+    Use the Open-Meteo Weekend Weather Tool to get the weather forecast for the weekend starting on {trip_date} in {city}.
+  expected_output: >
+    A concise 2-day weather forecast with temperature highs/lows and rain chance for the weekend starting on {trip_date}.
+  agent: weatherer
+
+planning_task:
+  description: >
+    Combine the researched activities and weather forecast into a clear weekend itinerary for {city} covering the weekend starting on {trip_date}.
+    Match activities to the most suitable weather conditions and provide suggestions for both days.
+    Format the itinerary in Markdown, including headers, bullet points, and times of day if relevant.
+  expected_output: >
+    A weekend itinerary in Markdown with activities organized by day and adjusted for the weather for the weekend starting on {trip_date}.
+  agent: planner
+
+critic_task:
+  description: >
+    Review the weekend itinerary for {city} covering the weekend starting on {trip_date} for balance, realism, and appeal.
+    Suggest improvements to activity choices, weather-appropriateness, or overall flow.
+  expected_output: >
+    A short critique with specific recommendations to improve the itinerary for the weekend starting on {trip_date}.
+  agent: critic
