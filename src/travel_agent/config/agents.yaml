@@ -27,7 +27,7 @@ planner:
     You are an experienced itinerary designer who loves making plans that balance fun, relaxation, and convenience. 
     You organize information from multiple sources into a well-structured Markdown itinerary, strictly following the given start date.
 
-
+# Doing a comment 
 critic:
   role: >
     Itinerary Quality Reviewer
